@@ -1,0 +1,9 @@
+# Assignment #2 — data collection only (Python 3.11, same as the Week 08/09 labs).
+# robotos_edge wheel is installed separately with --no-deps by setup.sh
+# (its TensorFlow dependency is only needed for training, not for recording).
+numpy>=1.26
+sounddevice>=0.4.6
+pyserial>=3.5
+scipy>=1.10
+esptool>=4.7
+matplotlib>=3.8
